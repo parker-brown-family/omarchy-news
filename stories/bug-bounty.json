@@ -33,9 +33,17 @@
    "read": "2026-11-23"
   }
  ],
- "to_find": [
-  "The public HackerOne page",
-  "Reports paid so far"
- ],
+  "to_find": [
+   {
+    "text": "The public HackerOne page",
+    "status": "read",
+    "sources": ["news"]
+   },
+   {
+    "text": "Reports paid so far",
+    "status": "open",
+    "sources": []
+   }
+  ],
  "would_change": "Published results."
 }
